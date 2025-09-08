@@ -2,7 +2,7 @@ import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import Movie from "./pages/Movie.jsx";
+import MoviePage from "./pages/MoviePage.tsx";
 import Home from "./pages/Home.jsx";
 import { Provider } from "react-redux";
 import store from "./store/store.js";
@@ -21,7 +21,7 @@ const router = createBrowserRouter([
       },
       {
         path: "/movie/:id",
-        element: <Movie />,
+        element: <MoviePage />,
       },
     ],
   },

@@ -6,3 +6,7 @@ app:
   tmdb:
     base-url: https://api.themoviedb.org/3/
     access-token: ${TMDB_ACCESS_TOKEN}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
